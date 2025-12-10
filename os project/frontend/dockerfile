@@ -1,0 +1,8 @@
+# PHP with Apache image
+FROM php:8.2-apache
+
+# Copy project files to server directory
+COPY . /var/www/html/
+
+# Enable Apache mod_rewrite (optional)
+RUN a2enmod rewrite
